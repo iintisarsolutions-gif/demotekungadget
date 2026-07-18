@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Kedai Repair Phone Klang - Tekun Gadget | Servis Baiki Handphone Pantas & Berjaminan</title>
+    <meta name="description" content="Sakit kepala skrin phone pecah, bateri kembung, atau masuk air? Tekun Gadget Klang sedia membantu baiki handphone anda sepantas 30 minit secara bersemuka (face-to-face). Percuma pemeriksaan! Hubungi kami sekarang.">
+    <meta name="keywords" content="repair phone klang, baiki handphone klang, kedai repair phone selangor, tekun gadget, repair iphone klang, tukar bateri phone klang, tukar skrin phone klang">
+    <meta name="author" content="Tekun Gadget">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tekungadget.com.my/">
+    <meta property="og:title" content="Kedai Repair Phone Klang - Tekun Gadget">
+    <meta property="og:description" content="Servis baiki peranti iOS & Android sepantas 30 minit di Klang. Jaminan waranti disediakan, harga telus, baiki face-to-face!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tekungadget.com.my/">
+    <meta property="twitter:title" content="Kedai Repair Phone Klang - Tekun Gadget">
+    <meta property="twitter:description" content="Servis baiki peranti iOS & Android sepantas 30 minit di Klang. Jaminan waranti disediakan, harga telus, baiki face-to-face!">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Tailwind CSS & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#0284c7', // Cyan/Blue Primary
+                            600: '#0369a1',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                            accent: '#f59e0b', // Vibrant Orange/Amber for CTAs
+                            darkBg: '#0b1329', // Premium Dark blue-slate
+                            cardBg: '#111d3a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Schema Markup JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Tekun Gadget",
+      "image": "https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&w=800&q=80",
+      "@id": "https://tekungadget.com.my/#localbusiness",
+      "url": "https://tekungadget.com.my/",
+      "telephone": "+601161013502",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jalan Selamat",
+        "addressLocality": "Klang",
+        "addressRegion": "Selangor",
+        "postalCode": "41100",
+        "addressCountry": "MY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 3.0449,
+        "longitude": 101.4451
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/",
+        "https://www.instagram.com/",
+        "https://www.tiktok.com/"
+      ]
+    }
+    </script>
+
+    <style>
+        .custom-gradient {
+            background: linear-gradient(135deg, #0b1329 0%, #1c2d5a 100%);
+        }
+        .accent-gradient {
+            background: linear-gradient(90deg, #38bdf8 0%, #0369a1 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+        }
+        .glass-header {
+            background: rgba(11, 19, 41, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(2, 132, 199, 0.15);
+        }
+        .scrolled {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* 3D Mockup Animations */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .phone-animate-3d {
+            transform-style: preserve-3d;
+            animation: floatPhone 6s ease-in-out infinite;
+            box-shadow: -15px 25px 35px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.1), inset -5px -5px 15px rgba(255,255,255,0.05);
+        }
+        @keyframes floatPhone {
+            0%, 100% { transform: rotateX(15deg) rotateY(-15deg) translateY(0); }
+            50% { transform: rotateX(10deg) rotateY(-20deg) translateY(-20px); }
+        }
+        .scanner-bar {
+            animation: scan 3s ease-in-out infinite alternate;
+            border-bottom: 2px solid #38bdf8;
+            box-shadow: 0 5px 20px rgba(56, 189, 248, 0.4);
+        }
+        @keyframes scan {
+            0% { height: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { height: 100%; opacity: 0; }
+        }
+        .animate-float-delayed {
+            animation: float-icon 4s ease-in-out 1s infinite alternate;
+        }
+        .animate-float-fast {
+            animation: float-icon 3s ease-in-out infinite alternate;
+        }
+        @keyframes float-icon {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-15px); }
+        }
+        .animate-shadow-pulse {
+            animation: shadowPulse 6s ease-in-out infinite;
+        }
+        @keyframes shadowPulse {
+            0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.6; }
+            50% { transform: translateX(-50%) scale(0.8); opacity: 0.3; }
+        }
+
+        /* Scroll Animations */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.7s ease-out;
+        }
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating WhatsApp Animation */
+        .animate-float-wa {
+            animation: floatWA 3s ease-in-out infinite alternate;
+        }
+        @keyframes floatWA {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-12px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans overflow-x-hidden">
+
+    <!-- Sticky Navigation Header -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 glass-header border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2 group">
+                    <span class="w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-brand-500/20 transform group-hover:rotate-12 transition-transform duration-300">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </span>
+                    <div>
+                        <span class="block font-black text-xl text-white tracking-wider">TEKUN<span class="text-brand-500">GADGET</span></span>
+                        <span class="block text-[10px] text-gray-400 tracking-widest uppercase font-semibold">Premium Device Repair</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex space-x-8 text-sm font-semibold text-gray-300">
+                    <a href="#about" class="hover:text-brand-500 transition-colors">Tentang Kami</a>
+                    <a href="#services" class="hover:text-brand-500 transition-colors">Servis Kami</a>
+                    <a href="#benefits" class="hover:text-brand-500 transition-colors">Kelebihan</a>
+                    <a href="#gallery" class="hover:text-brand-500 transition-colors">Galeri</a>
+                    <a href="#testimonials" class="hover:text-brand-500 transition-colors">Testimoni</a>
+                    <a href="#faq" class="hover:text-brand-500 transition-colors">FAQ</a>
+                    <a href="#contact" class="hover:text-brand-500 transition-colors">Hubungi</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden sm:flex items-center space-x-4">
+                    <!-- <a href="tel:+601161013502" class="text-white hover:text-brand-500 font-bold text-sm transition-colors flex items-center gap-2">
+                        <i class="fa-solid fa-phone-volume animate-pulse text-brand-500"></i> Call Now: 011-6101 3502
+                    </a> -->
+                    <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20tanya%20mengenai%20servis%20repair%20phone." target="_blank" rel="noopener" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-2.5 px-5 rounded-xl text-sm transition-all shadow-md shadow-brand-500/10 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Rujuk Sekarang
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-brand-500 focus:outline-none transition-colors" aria-label="Buka Menu">
+                    <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-header w-full absolute top-full left-0 border-t border-white/5 py-4 px-6 space-y-4 animate-fade-in">
+            <a href="#about" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Tentang Kami</a>
+            <a href="#services" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Servis Kami</a>
+            <a href="#benefits" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Kelebihan</a>
+            <a href="#gallery" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Galeri</a>
+            <a href="#testimonials" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Testimoni</a>
+            <a href="#faq" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">FAQ</a>
+            <a href="#contact" class="block text-gray-300 hover:text-brand-500 font-semibold py-2">Hubungi</a>
+            <div class="pt-4 border-t border-white/10 flex flex-col gap-3">
+                <a href="tel:+601161013502" class="text-center text-white bg-white/10 hover:bg-white/20 font-bold py-3 px-5 rounded-xl text-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Hubungi Terus
+                </a>
+                <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20tanya%20mengenai%20servis%20repair%20phone." target="_blank" rel="noopener" class="text-center bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-5 rounded-xl text-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Kami
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-36 custom-gradient text-white overflow-hidden">
+        <!-- Decorative Light Rays -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Content: Headline, Subheadline & CTA -->
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 px-4 py-2 rounded-full text-brand-500 text-xs sm:text-sm font-semibold tracking-wide uppercase mx-auto lg:mx-0">
+                        <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+                        Kedai Repair Telefon Pilihan #1 Klang
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Sakit Kepala Skrin Telefon <span class="text-transparent bg-clip-text accent-gradient text-glow">Pecah @ Rosak?</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg lg:text-xl text-gray-300 font-light max-w-2xl mx-auto lg:mx-0">
+                        Jangan risau! Di <strong class="text-white font-semibold">Tekun Gadget Klang</strong>, kami baiki peranti anda sepantas <strong class="text-brand-500">30 minit secara bersemuka (Face-to-Face)</strong> dengan jaminan waranti yang selamat & telus!
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20tanya%20mengenai%20servis%20repair%20phone." target="_blank" rel="noopener" class="w-full sm:w-auto bg-brand-500 hover:bg-brand-600 text-white font-bold text-lg py-4 px-8 rounded-xl shadow-lg shadow-brand-500/30 transition-all hover:-translate-y-1 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> Baiki Phone Saya Sekarang
+                        </a>
+                        <a href="tel:+601161013502" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-bold text-lg py-4 px-8 rounded-xl border border-white/10 transition-all hover:-translate-y-1 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-phone-volume text-xl"></i> Hubungi Terus
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="pt-8 border-t border-white/15 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div class="text-center lg:text-left">
+                            <span class="block text-3xl font-extrabold text-white">30Mins</span>
+                            <span class="block text-xs text-gray-400">Siap Pantas</span>
+                        </div>
+                        <div class="text-center lg:text-left border-x border-white/10 px-4">
+                            <span class="block text-3xl font-extrabold text-white">100%</span>
+                            <span class="block text-xs text-gray-400">Pakar Bertauliah</span>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <span class="block text-3xl font-extrabold text-white">Warranty</span>
+                            <span class="block text-xs text-gray-400">Sehingga 6 Bulan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Content: Premium Hero Image -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto w-full max-w-[320px] lg:max-w-none perspective-1000 flex justify-center py-10 lg:py-0">
+                        <!-- Neon backdrop border -->
+                        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-96 bg-gradient-to-r from-brand-500 to-sky-500 rounded-full blur-3xl opacity-40 animate-pulse"></div>
+                        
+                        <!-- 3D Phone Mockup -->
+                        <div class="w-[280px] sm:w-[300px] h-[580px] relative rounded-[3rem] border-[6px] border-slate-700 bg-slate-900 phone-animate-3d z-20">
+                            <!-- Glass reflection -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent rounded-[2.6rem] z-10 pointer-events-none"></div>
+                            
+                            <!-- Dynamic Island / Notch -->
+                            <div class="absolute top-4 left-1/2 -translate-x-1/2 w-28 h-7 bg-black rounded-full z-30 shadow-inner flex items-center justify-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-brand-500/50"></div>
+                                <div class="w-1.5 h-1.5 rounded-full bg-slate-700"></div>
+                            </div>
+                            
+                            <!-- Screen Content -->
+                            <div class="absolute inset-1.5 bg-brand-darkBg rounded-[2.5rem] overflow-hidden flex flex-col z-20">
+                                <!-- Top Half -->
+                                <div class="h-[45%] bg-gradient-to-br from-brand-700 to-brand-900 p-6 flex flex-col justify-end relative overflow-hidden">
+                                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
+                                    <i class="fa-solid fa-screwdriver-wrench text-white/20 text-7xl absolute -bottom-4 -right-2 transform -rotate-12"></i>
+                                    <h3 class="text-white font-extrabold text-2xl mb-1 relative z-10">Tekun<br>Gadget</h3>
+                                    <p class="text-brand-100 text-xs font-semibold tracking-wider uppercase relative z-10">Sistem Diagnosis...</p>
+                                </div>
+                                
+                                <!-- Bottom Half with Scanner -->
+                                <div class="h-[55%] bg-[#0f172a] p-5 relative">
+                                    <div class="absolute top-0 left-0 w-full bg-brand-500/20 scanner-bar z-10"></div>
+                                    
+                                    <div class="space-y-5 relative z-0 mt-4">
+                                        <!-- Stat 1 -->
+                                        <div class="bg-slate-800/50 rounded-xl p-3 border border-white/5">
+                                            <div class="flex items-center justify-between mb-2">
+                                                <div class="flex items-center gap-2">
+                                                    <i class="fa-solid fa-microchip text-brand-400 text-sm"></i>
+                                                    <span class="text-white text-xs font-semibold">Motherboard</span>
+                                                </div>
+                                                <span class="text-green-400 text-[10px] font-bold">OK</span>
+                                            </div>
+                                            <div class="h-1.5 w-full bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-green-500 w-[95%]"></div></div>
+                                        </div>
+                                        
+                                        <!-- Stat 2 -->
+                                        <div class="bg-slate-800/50 rounded-xl p-3 border border-red-500/30">
+                                            <div class="flex items-center justify-between mb-2">
+                                                <div class="flex items-center gap-2">
+                                                    <i class="fa-solid fa-battery-quarter text-red-400 text-sm animate-pulse"></i>
+                                                    <span class="text-white text-xs font-semibold">Bateri</span>
+                                                </div>
+                                                <span class="text-red-400 text-[10px] font-bold">WARNING</span>
+                                            </div>
+                                            <div class="h-1.5 w-full bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-red-500 w-[35%] animate-pulse"></div></div>
+                                        </div>
+
+                                        <!-- Stat 3 -->
+                                        <div class="bg-slate-800/50 rounded-xl p-3 border border-white/5">
+                                            <div class="flex items-center justify-between mb-2">
+                                                <div class="flex items-center gap-2">
+                                                    <i class="fa-solid fa-mobile-screen text-brand-400 text-sm"></i>
+                                                    <span class="text-white text-xs font-semibold">Integriti Skrin</span>
+                                                </div>
+                                                <span class="text-amber-400 text-[10px] font-bold">CHECKING</span>
+                                            </div>
+                                            <div class="h-1.5 w-full bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-amber-500 w-[60%]"></div></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="absolute top-[20%] -left-4 sm:-left-12 bg-white/10 backdrop-blur-md border border-white/20 p-3 rounded-2xl animate-float-delayed z-30 shadow-xl flex items-center justify-center">
+                            <i class="fa-solid fa-clipboard-check text-green-400 text-2xl drop-shadow-[0_0_10px_rgba(74,222,128,0.5)]"></i>
+                        </div>
+                        <div class="absolute bottom-[30%] -right-4 sm:-right-8 bg-brand-500/80 backdrop-blur-md border border-brand-400/50 px-4 py-2 rounded-xl animate-float-fast z-30 shadow-xl text-white font-bold text-xs flex items-center gap-2">
+                            <i class="fa-solid fa-bolt text-amber-300"></i> Pantas
+                        </div>
+
+                        <!-- Shadow on the floor -->
+                        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[250px] h-6 bg-black/60 blur-xl rounded-[100%] animate-shadow-pulse"></div>
+                        
+                        <!-- Embedded Card overlay -->
+                        <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 w-[90%] sm:w-full max-w-sm bg-brand-darkBg/95 backdrop-blur-md p-4 rounded-2xl border border-brand-500/30 flex items-center gap-4 z-40 shadow-2xl animate-float-delayed">
+                            <div class="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center text-green-400 shrink-0">
+                                <i class="fa-solid fa-shield-halved text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-white">Jaminan Jelas & Telus</p>
+                                <p class="text-xs text-gray-300">Tiada caj tersembunyi. Siasatan percuma!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Pengenalan Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Illustration / Image Grid -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="rounded-2xl overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=400&q=80" 
+                                 alt="Screwdriver repairing smartphone internal circuit board" 
+                                 class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+                                 onerror="this.src='https://placehold.co/400x300/0284c7/ffffff?text=Repair+Work'">
+                        </div>
+                        <div class="rounded-2xl overflow-hidden shadow-lg bg-brand-500 p-8 text-white">
+                            <p class="text-4xl font-extrabold">5K+</p>
+                            <p class="text-sm text-sky-100 font-medium mt-1">Telefon Berjaya Dibaiki</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-8">
+                        <div class="rounded-2xl overflow-hidden shadow-lg bg-slate-900 p-8 text-white">
+                            <p class="text-4xl font-extrabold">8Thn+</p>
+                            <p class="text-sm text-gray-400 font-medium mt-1">Pengalaman Industri</p>
+                        </div>
+                        <div class="rounded-2xl overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1601524909162-be87252be298?auto=format&fit=crop&w=400&q=80" 
+                                 alt="Modern technician testing smartphone system" 
+                                 class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+                                 onerror="this.src='https://placehold.co/400x300/0f172a/ffffff?text=Quality+Diagnostics'">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Copywriting (PAS Formula & Introduction) -->
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-brand-50 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                        Siapa Kami?
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        Memperkenalkan <span class="text-brand-500">Tekun Gadget</span> — Kepakaran Servis Telus Bersemuka
+                    </h2>
+                    
+                    <!-- PAS Agitation -->
+                    <p class="text-gray-600 leading-relaxed">
+                        Pernahkah anda mengalami situasi di mana peranti rosak secara mengejut, lalu dihantar ke kedai namun ditipu dengan kos alat ganti tiruan yang mahal? Kami faham, kepercayaan amat penting apabila ia melibatkan peranti peribadi yang mengandungi seribu satu privasi anda.
+                    </p>
+                    
+                    <!-- PAS Solution -->
+                    <p class="text-gray-600 leading-relaxed">
+                        Di <strong>Tekun Gadget Klang</strong>, kami mendefinisikan semula kualiti servis pembaikan peranti. Komitmen kami adalah memberikan ketelitian terbaik melalui <strong>pembongkaran & diagnosis secara terbuka (face-to-face)</strong> di hadapan anda. Tiada komponen yang akan ditukar senyap-senyap!
+                    </p>
+
+                    <!-- Unique Strengths Checklist -->
+                    <ul class="space-y-3 pt-2 text-slate-700">
+                        <li class="flex items-center gap-3 font-medium">
+                            <span class="w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-500">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Pemeriksaan & diagnosis kerosakan PERCUMA tanpa caj tersembunyi.
+                        </li>
+                        <li class="flex items-center gap-3 font-medium">
+                            <span class="w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-500">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Alat ganti berkualiti tinggi gred premium & original.
+                        </li>
+                        <li class="flex items-center gap-3 font-medium">
+                            <span class="w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-500">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Sistem penjejakan status pembaikan yang profesional.
+                        </li>
+                    </ul>
+
+                    <div class="pt-4">
+                        <a href="#services" class="inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white font-bold py-3.5 px-7 rounded-xl transition-all shadow-md shadow-brand-500/10">
+                            Lihat Jenis Servis <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servis / Produk Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <!-- Header Section -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <div class="inline-flex items-center gap-2 bg-brand-100 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                    Sedia Baiki Semua Model
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Servis Profesional Yang Kami Tawarkan
+                </h2>
+                <p class="text-gray-600">
+                    Daripada masalah kerosakan kecil hinggalah kerja-kerja mikrosolder papan induk yang rumit, kami memiliki kelengkapan moden & kepakaran tinggi untuk menyelesaikannya.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Tukar Skrin & LCD</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Skrin retak, pecah, tiada paparan (black screen), hantu sentuh (ghost touch), atau bergaris? Kami tukar skrin baru berkualiti tinggi sepantas 30 minit!
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-green-600 bg-green-50 px-2.5 py-1 rounded-full">Siap 30 Minit</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Tukar Skrin & LCD')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-battery-three-quarters"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Penukaran Bateri (Battery Replacement)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Bateri cepat habis, peratus kesihatan bateri rendah, bateri kembung menolak skrin, atau telefon kerap mati mengejut? Kami ganti bateri berkapasiti penuh demi keselamatan anda.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-green-600 bg-green-50 px-2.5 py-1 rounded-full">Gred Original</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Penukaran Bateri (Battery Replacement)')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Repair Motherboard (Papan Induk)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Telefon mati total, litar pintas (short circuit), masalah IC pengecasan, IC audio rosak, atau tidak menangkap isyarat wifi/telco? Kepakaran mikrosolder bertaraf tinggi kami sedia selesaikan.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full">Pakar Mikrosolder</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Repair Motherboard (Papan Induk)')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-droplet-slash"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Telefon Masuk Air (Water Damage)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Telefon terjatuh dalam air, mesin basuh, atau terkena air hujan lebat? Jangan cuba cas! Bawa terus kepada kami untuk rawatan ultra-sonik pembersihan kimia papan induk bagi menyelamatkan data berharga anda.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-red-600 bg-red-50 px-2.5 py-1 rounded-full">Rawatan Segera</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Telefon Masuk Air (Water Damage)')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-plug-circle-bolt"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Port Pengecasan & Port Audio</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Masalah longgar, tidak boleh cas, bateri lambat penuh, atau kabel penyambung tidak dikesan sama sekali? Tukar port cas baru agar pengecasan lancar & selamat semula.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-green-600 bg-green-50 px-2.5 py-1 rounded-full">Siap Segera</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Port Pengecasan & Port Audio')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-500 mb-6 text-2xl shadow-inner">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Lensa Kamera & Kamera Rosak</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Kamera tidak boleh fokus, bergegar, skrin kamera kabur, retak seribu, atau langsung hitam sewaktu mahu mengambil gambar? Kami sedia tukar lensa kamera serta sensor kamera original.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-yellow-600 bg-yellow-50 px-2.5 py-1 rounded-full">Gred Premium</span>
+                        <a href="javascript:void(0)" onclick="openBookingModal('Lensa Kamera & Kamera Rosak')" class="text-brand-500 hover:text-brand-600 font-bold text-sm flex items-center gap-1.5">
+                            Tempahan Slot <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Bottom CTA bar -->
+            <div class="mt-16 bg-brand-darkBg rounded-3xl p-8 text-white relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="absolute -top-12 -right-12 w-48 h-48 bg-brand-500/10 rounded-full blur-2xl"></div>
+                <div class="space-y-2 text-center md:text-left">
+                    <p class="text-2xl font-bold">Kerosakan Peranti Anda Tiada Dalam Senarai?</p>
+                    <p class="text-gray-400 text-sm max-w-xl">Jangan bimbang! Kami baiki hampir semua jenis masalah peranti. Hubungi pakar teknikal kami secara percuma untuk konsultasi pantas.</p>
+                </div>
+                <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20tanya%20mengenai%20kerosakan%20lain." target="_blank" rel="noopener" class="w-full md:w-auto bg-brand-accent hover:bg-amber-600 text-slate-950 font-extrabold py-4 px-8 rounded-xl transition-all shadow-lg hover:-translate-y-0.5 text-center flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Tanya Mengenai Masalah Anda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa Pilih Kami Section -->
+    <section id="benefits" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copywriting & Bulletpoints -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-brand-50 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                        Kelebihan Utama Kami
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        Mengapa Ribuan Penduduk Klang Memilih <span class="text-brand-500">Tekun Gadget</span>?
+                    </h2>
+                    <p class="text-gray-600">
+                        Kami bukan sekadar kedai membaiki biasa. Kami meletakkan integriti, kualiti kerja, dan kegembiraan anda sebagai keutamaan paling atas dalam setiap skru yang diputar.
+                    </p>
+
+                    <!-- Benefit Bullets -->
+                    <div class="grid sm:grid-cols-2 gap-6 pt-4">
+                        
+                        <!-- Benefit 1 -->
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-eye"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-1">Baiki Bersemuka</h4>
+                                <p class="text-gray-600 text-sm">Lihat proses diagnosis & penukaran komponen di depan mata demi jaminan privasi data.</p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 2 -->
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-hourglass-half"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-1">Siap Sepantas 30 Min</h4>
+                                <p class="text-gray-600 text-sm">Masalah biasa diganti pantas sambil anda menikmati kopi. Jimat masa anda.</p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 3 -->
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-1">Alat Ganti Premium</h4>
+                                <p class="text-gray-600 text-sm">Hanya spare part berkualiti premium terpilih digunakan bagi mengelakkan kerosakan berulang.</p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 4 -->
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-1">Jaminan Waranti</h4>
+                                <p class="text-gray-600 text-sm">Semua pembaikan dilindungi waranti bagi memastikan ketenangan fikiran anda.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Showcase -->
+                <div class="lg:col-span-6 relative">
+                    <!-- Tech background graphic -->
+                    <div class="absolute -inset-4 bg-gray-100 rounded-3xl transform rotate-3"></div>
+                    <div class="relative bg-brand-darkBg p-8 rounded-3xl text-white space-y-6 shadow-xl border border-white/5">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                            </div>
+                            <span class="text-xs text-gray-400 font-mono">System: Verified Excellence</span>
+                        </div>
+                        
+                        <!-- Mini Guarantee Box -->
+                        <div class="border-l-4 border-brand-accent pl-4 py-2 space-y-1 bg-white/5 rounded-r-lg">
+                            <p class="text-sm font-bold text-brand-accent uppercase tracking-wider">Jaminan Kepuasan 100%</p>
+                            <p class="text-xs text-gray-300">Kami komited untuk tidak mengenakan sebarang bayaran sekiranya peranti anda didapati tidak boleh dibaiki langsung semasa sesi diagnosis.</p>
+                        </div>
+
+                        <!-- Graphic visual checklist -->
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-center justify-between p-3 bg-white/5 rounded-xl border border-white/10">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+                                    <span class="text-sm font-semibold">Diagnosis Selesai</span>
+                                </div>
+                                <span class="text-xs text-green-400 font-bold bg-green-500/10 px-2 py-1 rounded-md">FREE</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-white/5 rounded-xl border border-white/10">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+                                    <span class="text-sm font-semibold">Alat Ganti Disahkan</span>
+                                </div>
+                                <span class="text-xs text-gray-300">Premium Gred</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-white/5 rounded-xl border border-white/10">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+                                    <span class="text-sm font-semibold">Ujian Kualiti Akhir (QC)</span>
+                                </div>
+                                <span class="text-xs text-blue-400 font-bold">100% Lulus</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section id="gallery" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <!-- Header Section -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <div class="inline-flex items-center gap-2 bg-brand-100 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                    Seni Pembaikan Peranti
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Galeri & Suasana Premis Kami
+                </h2>
+                <p class="text-gray-600">
+                    Saksikan suasana makmal baikpulih kami yang serba moden serta contoh-contoh kerja baikpulih teliti dari pasukan teknikal kami.
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Gallery Item 1 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-md bg-white border border-gray-200">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80" 
+                             alt="Tuntutan alat ganti skrin berkualiti tinggi" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Premise+1'">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-widest">Sesi Siasatan</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1">Pemeriksaan Mikro LCD</h4>
+                        <p class="text-gray-500 text-sm mt-2">Mengenal pasti litar terputus di sekeliling sambungan skrin.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-md bg-white border border-gray-200">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=600&q=80" 
+                             alt="Workshop repair tools bench" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Premise+2'">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-widest">Alat Profesional</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1">Stesen Mikrosolder Profesional</h4>
+                        <p class="text-gray-500 text-sm mt-2">Peralatan pematerian berkualiti tinggi bagi ketepatan maksimum.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group relative rounded-2xl overflow-hidden shadow-md bg-white border border-gray-200">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=600&q=80" 
+                             alt="Repairing phone battery change" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Premise+3'">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-widest">Sesi Baiki</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1">Pertukaran Bateri Bersemuka</h4>
+                        <p class="text-gray-500 text-sm mt-2">Penukaran bateri baharu di hadapan pelanggan dengan telus.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <!-- Header Section -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <div class="inline-flex items-center gap-2 bg-brand-50 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                    Testimoni Pelanggan
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Apa Kata Penduduk Klang Mengenai Kami?
+                </h2>
+                <p class="text-gray-600">
+                    Lebih daripada sekadar janji, kualiti servis kami dibuktikan melalui ulasan ikhlas oleh pelanggan-pelanggan sebenar.
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed">
+                            "Skrin iPhone saya pecah teruk masa kerja. Datang Tekun Gadget Klang, terus abang tech tukar depan mata tak sampai 30 minit siap. Memang telus sangat tak payah risau data hilang! Sangat-sangat recommended!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-6 border-t border-gray-200/50 mt-6">
+                        <div class="w-12 h-12 rounded-full bg-brand-500 text-white font-extrabold flex items-center justify-center shadow-md">
+                            MN
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Muhammad Nurhan</h4>
+                            <p class="text-xs text-gray-500">Klang, Selangor (Pelanggan iPhone 13)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed">
+                            "Sebelum ni phone selalu restart sendiri rupa-rupanya bateri dah kembung. Siasat kat kedai lain cakap kena repair board yang beratus-ratus ringgit. Tapi kat Tekun Gadget, abang tu check cakap tukar bateri saja. Alhamdulillah jimat gila!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-6 border-t border-gray-200/50 mt-6">
+                        <div class="w-12 h-12 rounded-full bg-amber-500 text-white font-extrabold flex items-center justify-center shadow-md">
+                            AS
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Aisyah Sofea</h4>
+                            <p class="text-xs text-gray-500">Bukit Tinggi, Klang (Pelanggan Samsung S21)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-700 italic text-sm leading-relaxed">
+                            "Kepakaran motherboard dorang memang power. Kedai biasa kata phone saya takleh baiki dah sebab masuk air short circuit. Abang kat sini gigih bersihkan & mikrosolder balik. Data-data penting bisnes saya dapat diselamatkan!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-6 border-t border-gray-200/50 mt-6">
+                        <div class="w-12 h-12 rounded-full bg-slate-900 text-white font-extrabold flex items-center justify-center shadow-md">
+                            HL
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Hazim Lokman</h4>
+                            <p class="text-xs text-gray-500">Port Klang (Pelanggan Huawei P40 Pro)</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <!-- Header Section -->
+            <div class="text-center mb-16 space-y-4">
+                <div class="inline-flex items-center gap-2 bg-brand-100 px-3 py-1.5 rounded-full text-brand-500 text-sm font-semibold uppercase tracking-wide">
+                    Soalan Lazim
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Ada Soalan? Kami Ada Jawapannya!
+                </h2>
+                <p class="text-gray-600">
+                    Berikut adalah antara persoalan utama yang kerap diajukan oleh para pelanggan sebelum mendapatkan perkhidmatan kami.
+                </p>
+            </div>
+
+            <!-- Accordion FAQ Container -->
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm transition-all">
+                    <button class="faq-btn w-full px-6 py-5 text-left font-bold text-slate-900 flex items-center justify-between hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                        <span>Berapa lama masa yang diambil untuk repair handphone?</span>
+                        <span class="faq-icon transform transition-transform duration-300"><i class="fa-solid fa-chevron-down text-brand-500"></i></span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100/50 pt-3">
+                        Bagi kerosakan lazim seperti penukaran skrin pecah (LCD), pertukaran bateri, ataupun port pengecasan, ia hanya mengambil masa sekitar 30 hingga 45 minit sahaja secara bersemuka. Manakala bagi masalah papan induk (motherboard) atau masalah masuk air teruk, ia mungkin mengambil masa sekitar 1 hingga 3 hari bekerja bergantung kepada kerumitan litar pintas.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm transition-all">
+                    <button class="faq-btn w-full px-6 py-5 text-left font-bold text-slate-900 flex items-center justify-between hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                        <span>Adakah diagnosis kerosakan dikenakan sebarang caj?</span>
+                        <span class="faq-icon transform transition-transform duration-300"><i class="fa-solid fa-chevron-down text-brand-500"></i></span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100/50 pt-3">
+                        Tidak. Sesi pemeriksaan & diagnosis kerosakan peranti anda di hadapan kaunter adalah <strong>100% PERCUMA</strong>. Kami hanya akan mencadangkan kos alat ganti selepas punca sebenar kerosakan dikenal pasti, dan tiada sebarang caj sekiranya anda memilih untuk tidak mahu meneruskan pembaikan.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm transition-all">
+                    <button class="faq-btn w-full px-6 py-5 text-left font-bold text-slate-900 flex items-center justify-between hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                        <span>Berapa lamakah tempoh jaminan (waranti) yang diberikan?</span>
+                        <span class="faq-icon transform transition-transform duration-300"><i class="fa-solid fa-chevron-down text-brand-500"></i></span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100/50 pt-3">
+                        Kami menyediakan waranti perlindungan bertulis bermula dari <strong>1 bulan sehingga 6 bulan</strong> (bergantung kepada jenis komponen serta kerja-kerja pembaikan yang dilakukan). Waranti ini meliputi kerosakan teknikal pada fungsi bahagian yang telah kami tukar.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm transition-all">
+                    <button class="faq-btn w-full px-6 py-5 text-left font-bold text-slate-900 flex items-center justify-between hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                        <span>Adakah data di dalam telefon saya selamat sepanjang pembaikan?</span>
+                        <span class="faq-icon transform transition-transform duration-300"><i class="fa-solid fa-chevron-down text-brand-500"></i></span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100/50 pt-3">
+                        Sangat selamat. Kebanyakan pembaikan fizikal seperti skrin dan bateri tidak menjejaskan perisian atau data memori telefon anda. Lebih-lebih lagi, proses pembaikan dilakukan secara terbuka di hadapan anda, memastikan privasi data gambar, perbankan, dan data peribadi anda terpelihara sepenuhnya.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm transition-all">
+                    <button class="faq-btn w-full px-6 py-5 text-left font-bold text-slate-900 flex items-center justify-between hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                        <span>Adakah saya perlu membuat temu janji sebelum hadir?</span>
+                        <span class="faq-icon transform transition-transform duration-300"><i class="fa-solid fa-chevron-down text-brand-500"></i></span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100/50 pt-3">
+                        Anda boleh terus berkunjung secara <i>walk-in</i> ke kedai kami pada waktu operasi. Walau bagaimanapun, kami amat menggalakkan anda menempah slot atau menghubungi kami terlebih dahulu melalui WhatsApp demi memastikan stok alat ganti khusus bagi model peranti anda sedia ada untuk pembaikan segera.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Hubungi Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-up">
+            <div class="grid lg:grid-cols-12 gap-12 items-stretch">
+                
+                <!-- Left: Business Info Panel -->
+                <div class="lg:col-span-5 bg-brand-darkBg text-white p-8 sm:p-12 rounded-3xl flex flex-col justify-between space-y-12 relative overflow-hidden shadow-xl">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-500/10 rounded-full blur-2xl"></div>
+                    
+                    <div class="space-y-6">
+                        <span class="inline-flex items-center gap-2 bg-brand-500/15 border border-brand-500/30 px-3 py-1.5 rounded-full text-brand-500 text-xs sm:text-sm font-semibold tracking-wide uppercase">
+                            Info Hubungan Kami
+                        </span>
+                        <h3 class="text-3xl font-extrabold">Hubungi Tekun Gadget Klang</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Pakar kami sedia membantu memberikan nasihat, sebut harga, dan konsultasi diagnostik secara atas talian.
+                        </p>
+                    </div>
+
+                    <!-- Contact details -->
+                    <div class="space-y-6">
+                        
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <span class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Alamat Kedai</h4>
+                                <p class="text-gray-300 text-xs sm:text-sm mt-1 leading-relaxed">
+                                    Jalan Selamat, Klang, Selangor, Malaysia.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <span class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">No Telefon</h4>
+                                <a href="tel:+601161013502" class="text-gray-300 text-xs sm:text-sm mt-1 block hover:text-brand-500 transition-colors">
+                                    011-6101 3502
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <span class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">E-mel Rasmi</h4>
+                                <a href="mailto:tekungadget@gmail.com" class="text-gray-300 text-xs sm:text-sm mt-1 block hover:text-brand-500 transition-colors">
+                                    tekungadget@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex items-start gap-4">
+                            <span class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-brand-500 text-lg flex-shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Waktu Operasi</h4>
+                                <p class="text-gray-300 text-xs sm:text-sm mt-1">
+                                    8.00 pagi - 11.00 mlm (Setiap Hari)
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Rapid Social Link Icons -->
+                    <div class="pt-6 border-t border-white/10 flex gap-4 text-xl">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-brand-500 hover:bg-white/10 transition-colors" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-brand-500 hover:bg-white/10 transition-colors" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-brand-500 hover:bg-white/10 transition-colors" aria-label="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Map Embed & Instant Quote Form -->
+                <div class="lg:col-span-7 flex flex-col gap-8">
+                    <!-- Map Card -->
+                    <div class="bg-gray-50 border border-gray-200 p-4 rounded-3xl shadow-sm flex flex-col h-full justify-between">
+                        <div class="space-y-2 mb-4">
+                            <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                                <i class="fa-solid fa-location-dot text-brand-500"></i> Panduan Lokasi Kedai
+                            </h4>
+                            <p class="text-gray-500 text-xs">Jalan Selamat, Klang (Waze / Google Maps)</p>
+                        </div>
+                        
+                        <!-- Map Embed Container (Placeholder fallback + standard Embed) -->
+                        <div class="w-full h-64 sm:h-80 rounded-2xl overflow-hidden shadow-inner border border-gray-200 relative bg-gray-200">
+                            <!-- Google Maps Embed Iframe -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15936.438596041697!2d101.44299495!3d3.04500155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc536ee1d72379%3A0xe5a36378ef86e4e3!2sJalan%20Selamat%2C%20Klang%2C%20Selangor!5e0!3m2!1sms!2smy!4v1700000000000!5m2!1sms!2smy" 
+                                class="w-full h-full border-0" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Google Maps - Lokasi Tekun Gadget Klang">
+                            </iframe>
+                        </div>
+
+                        <!-- Direct Navigation Buttons -->
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <a href="https://maps.google.com/?q=Jalan+Selamat+Klang" target="_blank" rel="noopener" class="bg-white hover:bg-gray-100 border border-gray-300 font-bold py-3 px-4 rounded-xl text-xs sm:text-sm text-center flex items-center justify-center gap-2 text-slate-800">
+                                <i class="fa-solid fa-map-pin text-red-500"></i> Buka Google Maps
+                            </a>
+                            <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20lokasi%20kedai%20anda." target="_blank" rel="noopener" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-4 rounded-xl text-xs sm:text-sm text-center flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-location-arrow"></i> Share Location
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-darkBg text-white pt-16 pb-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Col 1: About Brand -->
+                <div class="space-y-6">
+                    <a href="#" class="flex items-center space-x-2">
+                        <span class="w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center text-white font-extrabold text-xl shadow-lg">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </span>
+                        <div>
+                            <span class="block font-black text-xl tracking-wider">TEKUN<span class="text-brand-500">GADGET</span></span>
+                            <span class="block text-[10px] text-gray-400 tracking-widest uppercase font-semibold">Premium Device Repair</span>
+                        </div>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Kami komited untuk memberikan perkhidmatan membaiki telefon bimbit terbaik secara telus di kawasan Klang dan sekitarnya.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-white text-lg relative pb-2 before:absolute before:bottom-0 before:left-0 before:w-8 before:h-1 before:bg-brand-500">Pautan Pantas</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Servis Kami</a></li>
+                        <li><a href="#benefits" class="hover:text-white transition-colors">Kelebihan Kami</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition-colors">Galeri Bengkel</a></li>
+                        <li><a href="#testimonials" class="hover:text-white transition-colors">Ulasan Pelanggan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Services Offered -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-white text-lg relative pb-2 before:absolute before:bottom-0 before:left-0 before:w-8 before:h-1 before:bg-brand-500">Servis Kami</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#services" class="hover:text-white transition-colors">Tukar LCD Skrin</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Ganti Bateri Kembung</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Repair Motherboard</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Rawatan Masuk Air</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Port Pengecasan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Shortcut -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-white text-lg relative pb-2 before:absolute before:bottom-0 before:left-0 before:w-8 before:h-1 before:bg-brand-500">Hubungi Kami</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-brand-500"></i> 011-6101 3502
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-envelope text-brand-500"></i> tekungadget@gmail.com
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-brand-500"></i> Jalan Selamat, Klang
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright bar -->
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-center md:text-left text-xs text-gray-400 gap-4">
+                <p>&copy; 2026 Tekun Gadget. Hak Cipta Terpelihara. Direka secara premium untuk penukaran yang tinggi.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:underline">Polisi Privasi</a>
+                    <a href="#" class="hover:underline">Terma & Syarat</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/601161013502?text=Hi%20Tekun%20Gadget,%20saya%20nak%20tanya%20mengenai%20servis%20repair%20phone." 
+       target="_blank" 
+       rel="noopener" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25d366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 hover:-translate-y-1 active:scale-95 transition-all duration-300 animate-float-wa"
+       title="Hubungi Kami Di WhatsApp"
+       aria-label="WhatsApp Us">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll To Top Button -->
+    <button id="scroll-top-btn" 
+            class="hidden fixed bottom-24 right-6 z-50 bg-brand-darkBg border border-white/10 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-2xl hover:scale-115 active:scale-95 transition-all duration-300"
+            title="Kembali ke atas"
+            aria-label="Kembali ke atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal Tempahan Slot -->
+    <div id="booking-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+        <!-- Modal Content -->
+        <div class="bg-white rounded-3xl w-full max-w-lg mx-4 max-h-[90vh] overflow-y-auto shadow-2xl transform scale-95 transition-transform duration-300 relative" id="booking-modal-content">
+            <div class="sticky top-0 bg-white/95 backdrop-blur-md border-b border-gray-100 px-6 py-5 flex items-center justify-between z-10">
+                <h3 class="font-extrabold text-xl text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-calendar-check text-brand-500"></i> Tempahan Slot
+                </h3>
+                <button onclick="closeBookingModal()" class="text-gray-400 hover:text-red-500 transition-colors focus:outline-none bg-gray-100 hover:bg-red-50 w-8 h-8 rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6">
+                <form id="booking-form" onsubmit="submitBookingForm(event)" class="space-y-5">
+                    <div>
+                        <label for="b_name" class="block text-sm font-semibold text-slate-700 mb-1">Nama Penuh *</label>
+                        <input type="text" id="b_name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm" placeholder="Contoh: Ali bin Abu">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="b_phone" class="block text-sm font-semibold text-slate-700 mb-1">No. Telefon *</label>
+                            <input type="tel" id="b_phone" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm" placeholder="01X-XXXXXXX">
+                        </div>
+                        <div>
+                            <label for="b_model" class="block text-sm font-semibold text-slate-700 mb-1">Model Peranti *</label>
+                            <input type="text" id="b_model" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm" placeholder="Contoh: iPhone 13 Pro">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="b_service" class="block text-sm font-semibold text-slate-700 mb-1">Jenis Kerosakan / Servis *</label>
+                        <select id="b_service" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm bg-white">
+                            <option value="" disabled selected>Pilih Servis</option>
+                            <option value="Tukar Skrin & LCD">Tukar Skrin & LCD</option>
+                            <option value="Penukaran Bateri (Battery Replacement)">Penukaran Bateri (Battery Replacement)</option>
+                            <option value="Repair Motherboard (Papan Induk)">Repair Motherboard (Papan Induk)</option>
+                            <option value="Telefon Masuk Air (Water Damage)">Telefon Masuk Air (Water Damage)</option>
+                            <option value="Port Pengecasan & Port Audio">Port Pengecasan & Port Audio</option>
+                            <option value="Lensa Kamera & Kamera Rosak">Lensa Kamera & Kamera Rosak</option>
+                            <option value="Lain-lain Kerosakan">Lain-lain Kerosakan</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="b_date" class="block text-sm font-semibold text-slate-700 mb-1">Tarikh Hadir *</label>
+                            <input type="date" id="b_date" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm">
+                        </div>
+                        <div>
+                            <label for="b_time" class="block text-sm font-semibold text-slate-700 mb-1">Masa Hadir (Anggaran) *</label>
+                            <input type="time" id="b_time" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="b_notes" class="block text-sm font-semibold text-slate-700 mb-1">Nota Tambahan (Pilihan)</label>
+                        <textarea id="b_notes" rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all text-sm resize-none" placeholder="Terangkan simptom kerosakan jika ada..."></textarea>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-100">
+                        <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-brand-500/30 transition-all hover:-translate-y-1 flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Hantar Tempahan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vanilla JavaScript for interactions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Header Scroll Effects
+            const header = document.getElementById('main-header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled', 'py-2');
+                    header.classList.remove('py-4');
+                } else {
+                    header.classList.remove('scrolled', 'py-2');
+                    header.classList.add('py-4');
+                }
+            });
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when clicking a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+
+            // Accordion FAQ Logic
+            const faqButtons = document.querySelectorAll('.faq-btn');
+            faqButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('.faq-icon');
+                    const expanded = this.getAttribute('aria-expanded') === 'true';
+
+                    // Close all other FAQs
+                    faqButtons.forEach(otherBtn => {
+                        if (otherBtn !== btn) {
+                            otherBtn.setAttribute('aria-expanded', 'false');
+                            otherBtn.nextElementSibling.classList.add('hidden');
+                            otherBtn.querySelector('.faq-icon').classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Toggle current FAQ
+                    this.setAttribute('aria-expanded', !expanded);
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            // Scroll to Top Button Visibility
+            const scrollTopBtn = document.getElementById('scroll-top-btn');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    scrollTopBtn.classList.remove('hidden');
+                } else {
+                    scrollTopBtn.classList.add('hidden');
+                }
+            });
+
+            // Smooth Scroll to Top Execution
+            scrollTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Scroll Reveal Animation (Intersection Observer)
+            const revealElements = document.querySelectorAll('.reveal-up');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                root: null,
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+        });
+
+        const bookingModal = document.getElementById('booking-modal');
+        const bookingModalContent = document.getElementById('booking-modal-content');
+        const serviceSelect = document.getElementById('b_service');
+
+        function openBookingModal(serviceName) {
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+            
+            // Slight delay to allow display block to apply before changing opacity for transition
+            setTimeout(() => {
+                bookingModal.classList.remove('opacity-0');
+                bookingModalContent.classList.remove('scale-95');
+                bookingModalContent.classList.add('scale-100');
+            }, 10);
+
+            // Pre-select service if matched
+            if(serviceName) {
+                for(let i=0; i<serviceSelect.options.length; i++) {
+                    if(serviceSelect.options[i].value === serviceName) {
+                        serviceSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('opacity-0');
+            bookingModalContent.classList.remove('scale-100');
+            bookingModalContent.classList.add('scale-95');
+            
+            // Wait for transition to finish before hiding
+            setTimeout(() => {
+                bookingModal.classList.add('hidden');
+                bookingModal.classList.remove('flex');
+            }, 300);
+        }
+
+        // Close modal when clicking outside
+        bookingModal.addEventListener('click', function(e) {
+            if (e.target === bookingModal) {
+                closeBookingModal();
+            }
+        });
+
+        function submitBookingForm(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('b_name').value;
+            const phone = document.getElementById('b_phone').value;
+            const model = document.getElementById('b_model').value;
+            const service = document.getElementById('b_service').value;
+            const date = document.getElementById('b_date').value;
+            const time = document.getElementById('b_time').value;
+            const notes = document.getElementById('b_notes').value;
+            
+            let message = `*TEMPAHAN SLOT REPAIR T.GADGET*%0A%0A`;
+            message += `*Nama:* ${name}%0A`;
+            message += `*No. Telefon:* ${phone}%0A`;
+            message += `*Model Peranti:* ${model}%0A`;
+            message += `*Jenis Kerosakan:* ${service}%0A`;
+            message += `*Tarikh Hadir:* ${date}%0A`;
+            message += `*Masa Hadir:* ${time}%0A`;
+            
+            if(notes.trim() !== "") {
+                message += `*Nota Tambahan:* ${notes}%0A`;
+            }
+
+            const whatsappNumber = "601161013502";
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+            
+            window.open(whatsappUrl, '_blank');
+            closeBookingModal();
+            e.target.reset(); // Reset form
+        }
+    </script>
+</body>
+</html>
